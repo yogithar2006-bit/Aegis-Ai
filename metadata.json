@@ -1,0 +1,6 @@
+{
+  "name": "Email Legitimacy & Threat Analyzer",
+  "description": "Verify whether email addresses are real or fake, perform live DNS and MX checks, assess document transmission safety, and detect phishing threats, typosquatting, and impersonation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
